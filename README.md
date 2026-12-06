@@ -8,13 +8,13 @@ that writes one image summing up Sunday 6 December 2026's world news.
 A newspaper-front-page infographic, 1024x1024:
 
 - **HORMUZ IN FLAMES** — five tankers on fire, US F-16 crashes near the Strait of Hormuz.
-- **PAKISTAN** — 8 killed at the Reko Diq mine; militants stormed the copper-gold camp.
+- **PAKISTAN** — 8 hostages killed at the Reko Diq mine; militants stormed the copper-gold camp.
 - **FORT HOOD, TEXAS** — first US military execution in 65 years; Nidal Hasan executed by firing squad.
 - **GAZA** — Hamas military chief killed; Israel announces the strike.
 - **PAPUA, INDONESIA** — death toll rises to 62 in the unrest.
 - **CHINA** — tunnel fire kills 26 (expressway tunnel, Fujian).
 - **UKRAINE** — 12 dead, Kaniv dam targeted in Russian attacks.
-- Briefs strip: Gambia votes, Gaia's 2-billion-star map, Hadjar's maiden F1 pole, Bitcoin below $42,000.
+- Mini-cards: Gambia votes, ESA Gaia's 2-billion-star map, Hadjar's maiden F1 pole at the Abu Dhabi GP, Bitcoin below $42,000.
 
 ## How to run
 

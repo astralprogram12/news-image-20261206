@@ -1,6 +1,10 @@
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/astralprogram12/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/astralprogram12/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+
 # 6 December 2026 — The World in One Page
 
-Entry for the make.fun news-image bounty (`news-image-20261206`): a program
+Entry for the [make.fun news-image bounty](https://make.fun/bounty/news-image-20261206) (`news-image-20261206`): a program
 that writes one image summing up Sunday 6 December 2026's world news.
 
 ## What the image shows
